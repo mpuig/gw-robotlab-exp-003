@@ -1,6 +1,6 @@
 # EXP-003: does a recovered pick cost another delivery?
 
-**Draft for review, not a freeze or a result.** Written after the three-start pilot. No new cases have been generated. The public [experiment outline](https://gravityworks.cc/lab/003-failure-replay/) describes the question. [PROTOCOL.md](PROTOCOL.md) applies only to the pilot.
+**Historical draft, superseded by the [frozen evaluation](EVALUATION.md).** Written after the three-start pilot, before generating new cases. The public [experiment outline](https://gravityworks.cc/lab/003-failure-replay/) describes the question. [PROTOCOL.md](PROTOCOL.md) applies only to the pilot.
 
 ## Decision before running
 

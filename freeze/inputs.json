@@ -1,0 +1,37 @@
+{
+  "utc": "2026-12-30T13:43:05.910738+00:00",
+  "inputs": {
+    "versions": [
+      "3.12.11",
+      "3.17.0",
+      "2.6.0"
+    ],
+    "files": {
+      "src/robot_lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "src/robot_lab/config.py": "78e6dcfefbf0758e89777ddb2d7b26ba60dd0680f48fb24d2070efa513aa3fe5",
+      "src/robot_lab/controller.py": "ae3a4d3f21554fbb5696aeef5f1d8e4acc57fd28f2f5144875852e7c020493f7",
+      "src/robot_lab/evaluation.py": "ebb03924eaf77c893ec4244fe3b94c9fcc0b28fa3854b97e07b43b75f2f62247",
+      "src/robot_lab/runner.py": "00892bc390dd0e054784273701b00b83c25906fc46f7f7c22a4200d8b715c232",
+      "src/robot_lab/simulation.py": "b9aa5258b1519c6582151215f0a5f499edf779b4e578e2f784f18bee9bf386a3",
+      "assets/workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+      "configs/exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2",
+      "PROTOCOL.md": "48d351b5afe5a5c16b5a2eb853343c761d33c71070a4847a9880c2624d02a50a",
+      "fixtures/pins.json": "b5319c9c3ae1f32bb04713f095825d6711aa366df62c7e520fcc52f106ab9837",
+      "pilot.py": "7d05963505b3dbd82ccbac7122920e4505ca7bded1fc31e6a32bb35185494962",
+      "extract.py": "6795ce985a03021b59d8950052c21960a21c33522a51f9c62338c29927809fae",
+      "pyproject.toml": "02c68ae8caa559e5805262c2e5ead3a29c2e851459832f913f7c643ee81567fc",
+      "uv.lock": "2ed93cf3afc04c841ba9bf7ffa3bd466e3014ef7718729deb7c87b5197497cd2",
+      "fixtures/S030.npz": "e731fb39509c9dbefcb7babdbdbf8bef773305ef1b71dcb87ae5b532d6606c46",
+      "fixtures/S071.npz": "36359f1cfd4839381d2d29598080adaf6626b103d0c1d674492ba101bffc5013",
+      "fixtures/S072.npz": "df0ceea2b5c56a9e9c7751de6c7bcfa94c229bf64a5219fd9d757e35cdc86cab",
+      "EVALUATION.md": "3b35cb76ae384532b67f25c515833d01ef76bdd91bceaf34bb7baa75bf1ad935",
+      "evaluate.py": "aa506611541f21ea3de34b81385e4bd6952c1f03ae2ff7769c2fbad61407aeb3",
+      "suites.py": "eac10a2aa66f8e38e9ee8640a707618367b88895ac4912a2db7295cac64f3241",
+      "trace_check.py": "d88979c5f1649415410f1d5b19dda9c0f1882b93a8e3792f7eaa31ccfa40be2e",
+      "paired_metrics.py": "9f385fd1f2ab5954ce4abef8bf74b826388738b2c22e0e64bdeada65ee8a57b0",
+      "results.json": "64ca9d31443c7374e5f0413331d6624ccf6a754b0d59ccb044a038835409f2b8",
+      ".python-version": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d",
+      "fixtures/exp001-v1.csv": "6c817fea53dc7a9942391e05f003fdbe81b774a5196dfd49734cb10b615719ee"
+    }
+  }
+}

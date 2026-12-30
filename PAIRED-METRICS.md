@@ -1,4 +1,6 @@
-# EXP-003 paired metrics — preparation only
+# EXP-003 paired metrics — pilot interface
+
+The [completed evaluation](evidence/v1/report.md) now uses these functions on audited archives. Running this module by itself still reports only the earlier pilot.
 
 [paired_metrics.py](paired_metrics.py) checks the arithmetic proposed in
 [EVALUATION-DRAFT.md](EVALUATION-DRAFT.md). It does not change the

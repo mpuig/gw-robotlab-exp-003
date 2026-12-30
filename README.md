@@ -1,9 +1,42 @@
-# Robot Lab EXP-003 — DEVELOPMENT pilot only
+# Robot Lab EXP-003 — One millimeter, 21 changed outcomes
+
+Moving the pickup target 1 mm to the right fixed 10 missed deliveries and lost
+11 previously successful ones in 400 held-out simulated starts. The total went
+from 170 to 169. **Keep the baseline under the no-regressions rule.**
+
+[Technical report](evidence/v1/report.md) · [Protocol](EVALUATION.md) ·
+[Paired results](evidence/v1/pairs.csv) · [Frozen cases](freeze/roster.json)
+
+![The same 1 mm change loses deliveries on the left and gains them on the right.](evidence/v1/edges.svg)
+
+## Reproduce the evaluation
+
+Use a fresh output path with [uv](https://docs.astral.sh/uv/). The supplied
+freeze is the input. **Do not run lock or sample** to reproduce these cases.
+The local archive needs about 1 GiB. No other checkout or renderer is required.
+
+```sh
+uv sync --frozen
+uv run --frozen python evaluate.py verify
+uv run --frozen python evaluate.py run runs/reproduction --workers 4
+uv run --frozen python export_results.py runs/reproduction runs/export --compare evidence/v1
+uv run --frozen python -m pytest -q
+```
+
+The export audits every archived trace before comparison. Use
+`uv run --frozen python evaluate.py audit runs/reproduction` to audit alone.
+The strict comparison includes state hashes. If a platform gives different
+floating-point results, inspect the exported pairs and replay tolerances
+before interpreting the difference. Wall times and the archive digest are
+run-specific. The original evidence was recorded on macOS arm64. Use
+`uv run --frozen python plot_pairs.py` to emit the figure to stdout.
+
+## Development pilot
 
 The +1 mm pickup shift **lost S030 and gained S072**. Both controllers delivered
 on S071. Each delivered on two of the three known starts. This is a trade-off,
-not evidence of an improvement. No neighborhoods, held-out starts, or other
-controllers were evaluated. No tuning followed the comparison.
+not evidence of an improvement. The pilot used only the three known starts.
+No tuning followed the comparison.
 
 | Start | Block X offset (mm) | REPLAY | BASELINE | CANDIDATE |
 | --- | ---: | ---: | ---: | ---: |
@@ -91,7 +124,7 @@ uv run --frozen python inspect_picks.py
 
 This diagnostic requires bitwise repeatability. A hash mismatch does not by
 itself mean the pose or event tolerances in the pilot failed. The
-[proposed evaluation](EVALUATION-DRAFT.md) is separate and has not run.
+[subsequent evaluation](EVALUATION.md) retained the original candidate.
 
 ## Sources
 

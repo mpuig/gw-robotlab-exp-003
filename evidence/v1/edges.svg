@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 470" role="img" aria-labelledby="title desc">
+<title id="title">The pickup shift trades left-side deliveries for right-side deliveries</title>
+<desc id="desc">Two details of the held-out set. Each column is a sampled start. Solid dots are deliveries. Crosses are misses. Vertical stripes mark changed outcomes.</desc>
+<rect width="850" height="470" fill="#f6f5ef"/>
+<g font-family="sans-serif" font-size="20" fill="#191c1a">
+<text x="22" y="33" font-weight="bold">Starting offset · 0.1 mm bins</text>
+<circle cx="464" cy="26" r="6"/><text x="479" y="33">Delivered</text>
+<path d="M606 21l10 10m-10 0l10-10" stroke="#191c1a" stroke-width="2"/><text x="625" y="33">Missed</text>
+<rect x="725" y="17" width="15" height="17" fill="#ffbd95"/><text x="749" y="33">Changed</text>
+<text x="22" y="86" font-weight="bold">Left edge · 11 losses</text>
+<text x="22" y="136">Baseline</text>
+<text x="22" y="179">+1 mm</text>
+<path d="M147 105v92" stroke="#cdd0c7"/>
+<text x="147" y="225" text-anchor="middle">-9</text>
+<path d="M312 105v92" stroke="#cdd0c7"/>
+<text x="312" y="225" text-anchor="middle">-8.5</text>
+<path d="M477 105v92" stroke="#cdd0c7"/>
+<text x="477" y="225" text-anchor="middle">-8</text>
+<path d="M642 105v92" stroke="#cdd0c7"/>
+<text x="642" y="225" text-anchor="middle">-7.5</text>
+<path d="M807 105v92" stroke="#cdd0c7"/>
+<text x="807" y="225" text-anchor="middle">-7</text>
+<g transform="translate(163.5 129)"><title>H111: -8.99120505 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(196.5 129)"><title>H112: -8.83124781 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(229.5 129)"><title>H113: -8.739930244 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(262.5 129)"><title>H114: -8.641190374 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(295.5 129)"><title>H115: -8.535635817 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(328.5 129)"><title>H116: -8.440938317 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(361.5 129)"><title>H117: -8.300198076 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(394.5 129)"><title>H118: -8.259265836 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(427.5 129)"><title>H119: -8.110174556 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(460.5 129)"><title>H120: -8.020537642 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(493.5 129)"><title>H121: -7.984722509 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(526.5 129)"><title>H122: -7.849317428 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(559.5 129)"><title>H123: -7.76356071 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(592.5 129)"><title>H124: -7.681160596 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(625.5 129)"><title>H125: -7.57685109 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(658.5 129)"><title>H126: -7.472507624 mm, regressed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<circle cy="0" r="5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(691.5 129)"><title>H127: -7.310933398 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(724.5 129)"><title>H128: -7.291628227 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(757.5 129)"><title>H129: -7.161264348 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(790.5 129)"><title>H130: -7.040527244 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<text x="22" y="287" font-weight="bold">Right edge · 10 gains</text>
+<text x="22" y="337">Baseline</text>
+<text x="22" y="380">+1 mm</text>
+<path d="M147 306v92" stroke="#cdd0c7"/>
+<text x="147" y="426" text-anchor="middle">+8</text>
+<path d="M312 306v92" stroke="#cdd0c7"/>
+<text x="312" y="426" text-anchor="middle">+8.5</text>
+<path d="M477 306v92" stroke="#cdd0c7"/>
+<text x="477" y="426" text-anchor="middle">+9</text>
+<path d="M642 306v92" stroke="#cdd0c7"/>
+<text x="642" y="426" text-anchor="middle">+9.5</text>
+<path d="M807 306v92" stroke="#cdd0c7"/>
+<text x="807" y="426" text-anchor="middle">+10</text>
+<g transform="translate(163.5 330)"><title>H281: 8.080475333 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(196.5 330)"><title>H282: 8.185289953 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(229.5 330)"><title>H283: 8.21050372 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(262.5 330)"><title>H284: 8.361282991 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(295.5 330)"><title>H285: 8.441519147 mm, both</title>
+<circle cy="0" r="5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(328.5 330)"><title>H286: 8.590514722 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(361.5 330)"><title>H287: 8.676622843 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(394.5 330)"><title>H288: 8.7137476 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(427.5 330)"><title>H289: 8.824247154 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(460.5 330)"><title>H290: 8.986584005 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(493.5 330)"><title>H291: 9.078438477 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(526.5 330)"><title>H292: 9.107249612 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(559.5 330)"><title>H293: 9.241964705 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(592.5 330)"><title>H294: 9.312149402 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(625.5 330)"><title>H295: 9.429900862 mm, fixed</title>
+<rect x="-8" y="-16" width="16" height="75" fill="#ffbd95"/>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<circle cy="43" r="5"/>
+</g>
+<g transform="translate(658.5 330)"><title>H296: 9.510193718 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(691.5 330)"><title>H297: 9.686246267 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(724.5 330)"><title>H298: 9.712242995 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(757.5 330)"><title>H299: 9.816664224 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+<g transform="translate(790.5 330)"><title>H300: 9.99574675 mm, neither</title>
+<path d="M-4 -4l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+<path d="M-4 39l8 8m-8 0l8-8" stroke="#535b56" stroke-width="2.5"/>
+</g>
+</g></svg>
