@@ -1,0 +1,265 @@
+{
+  "source_commit": "2fd8fc0d556e6811d02370a5a101ed78cfb90c19",
+  "archive": "gw-robotlab-exp-001/runs/exp001-v1",
+  "manifest_sha256": "5828ab2866a01d30a61191bbe280b9eb453a8537e5ac2162ef1cf34e7c86f19a",
+  "archive_metadata": {
+    "utc": "2026-12-29T19:19:44.112073+00:00",
+    "versions": {
+      "mujoco": "3.17.0",
+      "numpy": "2.6.0",
+      "pillow": "13.0.0",
+      "python": "3.12.11"
+    },
+    "system": "macOS-27.2.1-arm64-arm-64bit",
+    "git_revision": null
+  },
+  "upstream_sha256": {
+    "src/robot_lab/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/robot_lab/config.py": "78e6dcfefbf0758e89777ddb2d7b26ba60dd0680f48fb24d2070efa513aa3fe5",
+    "src/robot_lab/controller.py": "ae3a4d3f21554fbb5696aeef5f1d8e4acc57fd28f2f5144875852e7c020493f7",
+    "src/robot_lab/evaluation.py": "ebb03924eaf77c893ec4244fe3b94c9fcc0b28fa3854b97e07b43b75f2f62247",
+    "src/robot_lab/runner.py": "00892bc390dd0e054784273701b00b83c25906fc46f7f7c22a4200d8b715c232",
+    "src/robot_lab/simulation.py": "b9aa5258b1519c6582151215f0a5f499edf779b4e578e2f784f18bee9bf386a3",
+    "assets/workcell.xml": "6f11ee89ddacf4c4106c218c25cb3a1acb393f0237f83c01f3cdfe28d08220c0",
+    "configs/exp001.toml": "8219f5d2447a6209c9436d75f288ff1a312c66ba837cae39dad54243aa689ae2"
+  },
+  "starts": {
+    "S030": {
+      "archive_sha256": {
+        "initial/S030.npz": "72b111c31775243c29efea09fbdd4b9d991e5bc77356c818c627be64de6c446d",
+        "episodes/S030/nominal/trajectory.npz": "17cee1d9c4c8dc238fe0ef425347ab7496cb0596b5468d2824f8116f2e6fa1d0",
+        "episodes/S030/nominal/result.json": "49075507373e9fc428b64bef60d9132397d995bfab476dc443a5c7d5cadafdab",
+        "episodes/S030/nominal/events.jsonl": "8ba5456b530d82fa8eea593a49fe260490b78b4212d92764c3c62c17569a6467"
+      },
+      "fixture_sha256": "e731fb39509c9dbefcb7babdbdbf8bef773305ef1b71dcb87ae5b532d6606c46",
+      "nominal": {
+        "offset_mm": -8.173614649,
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.266
+      },
+      "events": [
+        [
+          "prepare",
+          0
+        ],
+        [
+          "descend",
+          200
+        ],
+        [
+          "close",
+          600
+        ],
+        [
+          "lift",
+          800
+        ],
+        [
+          "transfer",
+          1200
+        ],
+        [
+          "lower",
+          1800
+        ],
+        [
+          "release",
+          2000
+        ],
+        [
+          "enter",
+          2107
+        ],
+        [
+          "exit",
+          2121
+        ],
+        [
+          "enter",
+          2133
+        ],
+        [
+          "retract",
+          2200
+        ],
+        [
+          "return",
+          2400
+        ],
+        [
+          "verified_delivery",
+          2633
+        ],
+        [
+          "hold",
+          3000
+        ],
+        [
+          "motion_completed",
+          3059
+        ],
+        [
+          "end",
+          4000
+        ]
+      ]
+    },
+    "S071": {
+      "archive_sha256": {
+        "initial/S071.npz": "de2bf18dd711d0339847a50e455cc4b6bca540aee48d68e1beaa4d5a656e2b97",
+        "episodes/S071/nominal/trajectory.npz": "72072490e7d29881a121c229517df235a567a0f249eadb8c672ae301f77d63e6",
+        "episodes/S071/nominal/result.json": "3f6b13d6dc03ffdb0d1c9858d28fe844d410425e650aba7fa2aabee705e166fb",
+        "episodes/S071/nominal/events.jsonl": "015faa7ba58e3474687896721a6b36c188fe2f216aebd4eb3b36f01255004899"
+      },
+      "fixture_sha256": "36359f1cfd4839381d2d29598080adaf6626b103d0c1d674492ba101bffc5013",
+      "nominal": {
+        "offset_mm": 8.144516021,
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264
+      },
+      "events": [
+        [
+          "prepare",
+          0
+        ],
+        [
+          "descend",
+          200
+        ],
+        [
+          "close",
+          600
+        ],
+        [
+          "lift",
+          800
+        ],
+        [
+          "transfer",
+          1200
+        ],
+        [
+          "lower",
+          1800
+        ],
+        [
+          "release",
+          2000
+        ],
+        [
+          "enter",
+          2107
+        ],
+        [
+          "exit",
+          2121
+        ],
+        [
+          "enter",
+          2132
+        ],
+        [
+          "retract",
+          2200
+        ],
+        [
+          "return",
+          2400
+        ],
+        [
+          "verified_delivery",
+          2632
+        ],
+        [
+          "hold",
+          3000
+        ],
+        [
+          "motion_completed",
+          3059
+        ],
+        [
+          "end",
+          4000
+        ]
+      ]
+    },
+    "S072": {
+      "archive_sha256": {
+        "initial/S072.npz": "efd08293ebb6725455ae5c81e0ad7a526c0822a32f11eea9d29599d430bad756",
+        "episodes/S072/nominal/trajectory.npz": "a0bf4a93005210aaf0a4dbbbeef35fb25162457ac98dd020b7cb6045094d70b0",
+        "episodes/S072/nominal/result.json": "f52002040096dafe003c767623a86fe6d7cdf9c0b33ae5f1b3d069cdf2888684",
+        "episodes/S072/nominal/events.jsonl": "b975d55b23c084a4cafd4ad6beded8442cdd7e8697c04cbae40d527145fceded"
+      },
+      "fixture_sha256": "df0ceea2b5c56a9e9c7751de6c7bcfa94c229bf64a5219fd9d757e35cdc86cab",
+      "nominal": {
+        "offset_mm": 8.794128137,
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null
+      },
+      "events": [
+        [
+          "prepare",
+          0
+        ],
+        [
+          "descend",
+          200
+        ],
+        [
+          "close",
+          600
+        ],
+        [
+          "lift",
+          800
+        ],
+        [
+          "transfer",
+          1200
+        ],
+        [
+          "lower",
+          1800
+        ],
+        [
+          "release",
+          2000
+        ],
+        [
+          "retract",
+          2200
+        ],
+        [
+          "return",
+          2400
+        ],
+        [
+          "hold",
+          3000
+        ],
+        [
+          "motion_completed",
+          3059
+        ],
+        [
+          "delivery_timeout",
+          4000
+        ],
+        [
+          "end",
+          4000
+        ]
+      ]
+    }
+  }
+}

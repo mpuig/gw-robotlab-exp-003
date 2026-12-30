@@ -1,0 +1,164 @@
+{
+  "scope": "EXP-003 DEVELOPMENT only",
+  "started_utc": "2026-12-30T11:18:26.822163+00:00",
+  "system": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.11",
+  "mujoco": "3.17.0",
+  "numpy": "2.6.0",
+  "command": "uv run --frozen python pilot.py results.json",
+  "sha256": {
+    "PROTOCOL.md": "48d351b5afe5a5c16b5a2eb853343c761d33c71070a4847a9880c2624d02a50a",
+    "fixtures/pins.json": "b5319c9c3ae1f32bb04713f095825d6711aa366df62c7e520fcc52f106ab9837",
+    "pilot.py": "7d05963505b3dbd82ccbac7122920e4505ca7bded1fc31e6a32bb35185494962",
+    "extract.py": "6795ce985a03021b59d8950052c21960a21c33522a51f9c62338c29927809fae",
+    "pyproject.toml": "02c68ae8caa559e5805262c2e5ead3a29c2e851459832f913f7c643ee81567fc",
+    "uv.lock": "2ed93cf3afc04c841ba9bf7ffa3bd466e3014ef7718729deb7c87b5197497cd2"
+  },
+  "checks": {
+    "states_per_episode": 4001,
+    "commands_per_episode": 800,
+    "position_tolerance_m": 1e-05,
+    "angle_tolerance_rad": 0.0001,
+    "event_tolerance_ticks": 1
+  },
+  "starts": {
+    "S030": {
+      "offset_mm": -8.173614649,
+      "state_sha256": "4f49c2e23cc4dcc60617387d7262820c8e79a4122d3cd49f31820352932c6ab0",
+      "REPLAY": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.266,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "ac6b0ed2cd3c19c4e447aff8c5b69c5431e962963ad5039787b635360cf0a571",
+        "trace_verified": true
+      },
+      "BASELINE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.266,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "ac6b0ed2cd3c19c4e447aff8c5b69c5431e962963ad5039787b635360cf0a571",
+        "trace_verified": true
+      },
+      "CANDIDATE": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "actions_sha256": "0378f9e3ce3c89e1ee9004add8fa98b9144f389edf7f6ab2ca14a2530bca84fc",
+        "states_sha256": "a2624736ef98671abb6ed11197d7f1824e722e693c83e213f94a5686ae96cd3f",
+        "trace_verified": true
+      }
+    },
+    "S071": {
+      "offset_mm": 8.144516021,
+      "state_sha256": "7e881b5e4db07ec4ba0a980b4799a18de9e65fc9b6744b577ba10800a33c8671",
+      "REPLAY": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "7782f488c9e738b006fd7ce794085e6af3bff8f8d79349c56ebd00cd32d95506",
+        "trace_verified": true
+      },
+      "BASELINE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.1151007970493858e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "7782f488c9e738b006fd7ce794085e6af3bff8f8d79349c56ebd00cd32d95506",
+        "trace_verified": true
+      },
+      "CANDIDATE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "actions_sha256": "0378f9e3ce3c89e1ee9004add8fa98b9144f389edf7f6ab2ca14a2530bca84fc",
+        "states_sha256": "2c4fa98dec04beb4c292859eb520658f425a4b07caef0d654d204e7a06fe08d9",
+        "trace_verified": true
+      }
+    },
+    "S072": {
+      "offset_mm": 8.794128137,
+      "state_sha256": "27b3b8b8fdf836cc924e4f6868726b3c069b02b8ed0a710f74e60bbda8c1ef11",
+      "REPLAY": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.0745380149674385e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "65e116857a02c417d76790024521114446e754b314b2afd5543ba09e54bbb0ad",
+        "trace_verified": true
+      },
+      "BASELINE": {
+        "M": true,
+        "D": false,
+        "classification": "completed_missed",
+        "motion_s": 6.118,
+        "delivery_s": null,
+        "archive_check": {
+          "verified": true,
+          "max_position_m": 0.0,
+          "max_angle_rad": 1.0745380149674385e-07,
+          "max_event_ticks": 0
+        },
+        "actions_sha256": "47ecfbbf8255f464cf5eee9c4b3eb6d204f7667e6935f45606b1c3862b9214b2",
+        "states_sha256": "65e116857a02c417d76790024521114446e754b314b2afd5543ba09e54bbb0ad",
+        "trace_verified": true
+      },
+      "CANDIDATE": {
+        "M": true,
+        "D": true,
+        "classification": "completed_delivered",
+        "motion_s": 6.118,
+        "delivery_s": 5.264,
+        "actions_sha256": "0378f9e3ce3c89e1ee9004add8fa98b9144f389edf7f6ab2ca14a2530bca84fc",
+        "states_sha256": "19d9a8ce78e6566986e7f755845e0a971f6f4c823efad347b6dc7c45ea2a48fb",
+        "trace_verified": true
+      }
+    }
+  }
+}

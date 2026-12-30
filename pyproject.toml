@@ -1,0 +1,11 @@
+[project]
+name = "robotlab-exp-003"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["mujoco==3.17.0", "numpy==2.6.0"]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
+
+[tool.ruff]
+line-length = 100

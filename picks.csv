@@ -1,0 +1,7 @@
+scenario,controller,block_x_mm_1.2s,tcp_x_mm_1.2s,block_minus_tcp_x_mm_1.2s,opening_mm_1.2s,block_center_z_mm_2.4s,classification
+S030,BASELINE,-7.877764,0.000000,-7.877764,40.000000,133.131394,completed_delivered
+S030,CANDIDATE,-8.229144,0.967006,-9.196150,40.079020,14.997392,completed_missed
+S071,BASELINE,7.853971,-0.000000,7.853971,40.000000,133.156222,completed_delivered
+S071,CANDIDATE,8.144516,1.000000,7.144516,40.000000,133.163574,completed_delivered
+S072,BASELINE,8.850628,0.033570,8.817058,40.080398,14.997392,completed_missed
+S072,CANDIDATE,8.794128,1.000000,7.794128,40.000000,133.165118,completed_delivered
